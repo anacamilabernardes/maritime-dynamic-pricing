@@ -1,0 +1,5 @@
+demand_factor,cost_factor,price,teu,block_cancel,action,opportunity_cost,floor_per_teu,accept_margin,decline_margin,gain_vs_decline,revenue_per_available_teu_leg,occupancy_pct,rejected_teu
+0.75,1.0,2650,50,0.08,ACCEPT,50339.23,2094.33,191229.36,165668.6,25560.77,995.7,87.74,42.84
+1.0,1.0,2650,50,0.08,ACCEPT,73288.85,2593.24,201908.34,199297.19,2611.15,1051.33,89.69,76.67
+1.25,1.0,2650,50,0.08,DECLINE,86055.41,2870.77,209129.1,219284.51,-10155.41,1116.7,82.71,105.68
+1.0,1.2,2650,50,0.08,ACCEPT,65627.04,2626.67,179210.37,178137.41,1072.96,1051.33,89.69,76.67

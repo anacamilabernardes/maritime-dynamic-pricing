@@ -1,0 +1,28 @@
+origin,destination,requests,cancelled
+Itapoa,Salvador,6107,555
+Itapoa,Santos,5668,534
+Manaus,Salvador,5627,804
+Manaus,Suape,4849,567
+Manaus,Vila do Conde,4224,463
+Paranagua,Pecem,5131,675
+Paranagua,Santos,4048,438
+Paranagua,Suape,4585,472
+Rio Grande,Itapoa,3567,331
+Rio Grande,Salvador,5001,572
+Rio Grande,Santos,4384,375
+Rio de Janeiro,Salvador,5356,431
+Rio de Janeiro,Suape,6022,529
+Salvador,Rio Grande,7306,929
+Salvador,Santos,6510,848
+Salvador,Suape,6683,479
+Santos,Pecem,6678,660
+Santos,Rio Grande,7763,948
+Santos,Rio de Janeiro,3355,296
+Santos,Salvador,10934,945
+Santos,Suape,10320,1102
+Suape,Pecem,7247,767
+Suape,Rio Grande,6047,962
+Suape,Salvador,12561,1485
+Suape,Santos,5453,689
+Vila do Conde,Salvador,7025,788
+Vila do Conde,Suape,6369,747

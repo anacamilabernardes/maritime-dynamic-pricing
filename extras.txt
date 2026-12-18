@@ -1,0 +1,5 @@
+-r requirements.txt
+econml==0.17.1
+mlflow-skinny==3.18.1
+pyspark==3.5.5
+psycopg[binary]==3.3.10
